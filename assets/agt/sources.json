@@ -1,0 +1,192 @@
+{
+  "catalogs": [
+    "https://esquinagames.net/provider/agt",
+    "https://catalogo.bhgdev.com.br/"
+  ],
+  "images": [
+    {
+      "name": "Halloween X",
+      "category": "slots",
+      "file": "halloween-x.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Halloween%20X_1.png"
+    },
+    {
+      "name": "Viking Web Of Glory",
+      "category": "slots",
+      "file": "viking-web-of-glory.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Viking%20Web%20Of%20Glory_1.png"
+    },
+    {
+      "name": "Fox Chef",
+      "category": "slots",
+      "file": "fox-chef.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Fox%20Chef.png"
+    },
+    {
+      "name": "Medieval",
+      "category": "slots",
+      "file": "medieval.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Medieval_1.png"
+    },
+    {
+      "name": "Halloween Trick",
+      "category": "slots",
+      "file": "halloween-trick.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Halloween%20Trick_1.png"
+    },
+    {
+      "name": "Saloon Shots",
+      "category": "slots",
+      "file": "saloon-shots.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Saloon%20Shots.png"
+    },
+    {
+      "name": "Halloween 25",
+      "category": "slots",
+      "file": "halloween-25.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Halloween%2025_1.png"
+    },
+    {
+      "name": "Halloween Vip 30",
+      "category": "slots",
+      "file": "halloween-vip-30.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Halloween%20Vip%2030.png"
+    },
+    {
+      "name": "Starfire",
+      "category": "slots",
+      "file": "starfire.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Starfire.png"
+    },
+    {
+      "name": "Monstros",
+      "category": "slots",
+      "file": "monstros.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Monstros.png"
+    },
+    {
+      "name": "Halloween",
+      "category": "slots",
+      "file": "halloween.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Halloween_1.png"
+    },
+    {
+      "name": "Show 3",
+      "category": "bingo",
+      "file": "show-3.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Show%203_1.png"
+    },
+    {
+      "name": "Mega Champion",
+      "category": "bingo",
+      "file": "mega-champion.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Mega%20Champion_1.png"
+    },
+    {
+      "name": "Mayan Secret",
+      "category": "bingo",
+      "file": "mayan-secret.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Mayan%20Secret_1.png"
+    },
+    {
+      "name": "TurBingo",
+      "category": "bingo",
+      "file": "turbingo.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/TurBingo_1.png"
+    },
+    {
+      "name": "90's Turbo",
+      "category": "bingo",
+      "file": "90-s-turbo.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Turbo90_1.png"
+    },
+    {
+      "name": "Nine Balls",
+      "category": "bingo",
+      "file": "nine-balls.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Nine%20Balls_1.png"
+    },
+    {
+      "name": "Lucky Pearl",
+      "category": "bingo",
+      "file": "lucky-pearl.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Lucky%20Pearl_1.png"
+    },
+    {
+      "name": "Zen Bingo",
+      "category": "bingo",
+      "file": "zen-bingo.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Zen%20Bingo_1.png"
+    },
+    {
+      "name": "Turbo H",
+      "category": "bingo",
+      "file": "turbo-h.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Turbo%20H_1.png"
+    },
+    {
+      "name": "Silverball",
+      "category": "bingo",
+      "file": "silverball.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Silverball_1.png"
+    },
+    {
+      "name": "Pharaos",
+      "category": "bingo",
+      "file": "pharaos.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Pharaos_1.png"
+    },
+    {
+      "name": "Shootball",
+      "category": "bingo",
+      "file": "shootball.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Shootball_1.png"
+    },
+    {
+      "name": "Bingo Box",
+      "category": "bingo",
+      "file": "bingo-box.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Bingo%20Box.png"
+    },
+    {
+      "name": "Farmland Bingo",
+      "category": "bingo",
+      "file": "farmland-bingo.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Farmland%20Bingo.png"
+    },
+    {
+      "name": "Pachinko 3",
+      "category": "bingo",
+      "file": "pachinko-3.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Pachinko%203.png"
+    },
+    {
+      "name": "Show Ball 3",
+      "category": "bingo",
+      "file": "show-ball-3.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Show%20Ball%203.png"
+    },
+    {
+      "name": "Show Ball Light",
+      "category": "bingo",
+      "file": "show-ball-light.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Show%20Ball%20Light.png"
+    },
+    {
+      "name": "Super Bonus Special",
+      "category": "bingo",
+      "file": "super-bonus-special.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Super%20Bonus%20Special.png"
+    },
+    {
+      "name": "Fortune Bingo",
+      "category": "bingo",
+      "file": "fortune-bingo.webp",
+      "source": "https://cdn.hypegaming.io/uploads/jogos/Fortune%20Bingo_2.png"
+    }
+  ],
+  "missing": [
+    "Queen Of The Nile Gold"
+  ],
+  "note": "Catalog thumbnails for AGT. Only five specific contributions confirmed separately; gallery documents the provider catalog."
+}
