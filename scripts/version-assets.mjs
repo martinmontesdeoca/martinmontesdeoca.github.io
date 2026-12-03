@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const assetPaths = ['assets/portfolio.css', 'assets/portfolio.js', 'assets/hero-projects.js'];
+const assetPaths = ['assets/portfolio.css', 'assets/portfolio.js', 'assets/hero-projects.js', 'visits.js'];
 const versions = new Map();
 for (const path of assetPaths) {
   const content = (await readFile(join(root, path), 'utf8')).replaceAll('\r\n', '\n');
@@ -19,7 +19,7 @@ for (const page of pages) {
   const path = join(root, page);
   const before = await readFile(path, 'utf8');
   const after = before.replace(
-    /((?:href|src)=")((?:\.\.\/)?assets\/(?:portfolio\.css|portfolio\.js|hero-projects\.js))(?:\?v=[a-f0-9]+)?(")/g,
+    /((?:href|src)=")((?:\.\.\/)?(?:assets\/(?:portfolio\.css|portfolio\.js|hero-projects\.js)|visits\.js))(?:\?v=[a-f0-9]+)?(")/g,
     (_, prefix, asset, suffix) => `${prefix}${asset}?v=${versions.get(asset.replace(/^\.\.\//, ''))}${suffix}`,
   );
   if (before === after) continue;

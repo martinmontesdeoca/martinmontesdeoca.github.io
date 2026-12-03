@@ -12,4 +12,6 @@ Before publishing CSS or shared JavaScript changes, run node scripts/version-ass
 
 Featured projects: the home carousel rotates every 7 seconds, with manual selection and a pause control. It stops on keyboard focus and respects reduced-motion preferences. Without JavaScript, the first project remains available.
 
+Visit counter: production page loads are counted with Hits, not unique visitors. A new counting period began on December 3, 2026 using the key martinmontesdeoca.github.io/portfolio-2026-12-03. It starts with zero recorded loads; the first public page load increments it to one. Local previews do not count. The previous counter's history is retained separately. Verify the deployment through HTML/JS downloads and the read-only statistics API, avoiding badge loads that would count as visits. visits.js is content-versioned like the other shared assets.
+
 The video asset is large (~82 MB); GitHub may reject files over 100 MB.
