@@ -127,6 +127,7 @@ figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
 .footer-name span { color: #8c9dae; }
 .visit-counter { line-height: 0; }
 .visit-counter img { max-width: 130px; height: 20px; }
+.visit-counter a { font-size: 12px; line-height: 1.5; }
 .project-intro { padding-block: 40px 42px; }
 .back-link { min-height: 44px; display: inline-flex; align-items: center; color: var(--muted); font-size: 12px; margin-bottom: 28px; }
 .back-link:hover { color: var(--accent); }
