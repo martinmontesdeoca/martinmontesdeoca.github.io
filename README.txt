@@ -8,4 +8,6 @@ GitHub Pages deployment:
 2. Settings > Pages > Deploy from a branch > main > /(root).
 3. Open https://martinmontesdeoca.github.io/ once deployment completes.
 
+Featured projects: the home carousel rotates every 7 seconds, with manual selection and a pause control. It stops on keyboard focus and respects reduced-motion preferences. Without JavaScript, the first project remains available.
+
 The video asset is large (~82 MB); GitHub may reject files over 100 MB.

@@ -11,6 +11,7 @@
     <title>Martin Montes de Oca | Senior Game Developer · Unity, HTML5 &amp; XR</title>
     <link rel="stylesheet" href="assets/portfolio.css">
     <script src="assets/portfolio.js" defer></script>
+    <script src="assets/hero-projects.js" defer></script>
     <script src="visits.js" defer></script>
   </head>
   <body>
@@ -32,9 +33,44 @@
           </div>
           <p class="hero-location">Based in Uruguay</p>
         </div>
-        <a class="hero-feature" href="projects/vault-games.html"><img src="assets/vault/neon-vault.jpg" alt="Neon Vault, part of the VAULT GAMES collection" class="" loading="eager" decoding="async">
-          <div><span>LATEST PERSONAL PROJECT</span><strong>VAULT GAMES <span aria-hidden="true">↗</span></strong><small>TypeScript · PixiJS · WebGL</small>
-          </div></a>
+        <section class="hero-showcase" aria-label="Featured projects" aria-roledescription="carousel" data-project-showcase>
+          <div class="hero-slides" aria-live="off">
+            <article class="hero-slide" aria-label="1 of 4" aria-roledescription="slide">
+              <a class="hero-feature" href="projects/vault-games.html">
+                <div class="hero-feature-visual"><img src="assets/vault/neon-vault.jpg" alt="Neon Vault, part of the VAULT GAMES collection" width="1280" height="800" loading="eager" decoding="async"></div>
+                <div class="hero-feature-copy"><span>PERSONAL PROJECT · PLAYABLE IN YOUR BROWSER</span><strong>VAULT GAMES</strong><small>TypeScript · PixiJS · WebGL</small></div>
+              </a>
+            </article>
+            <article class="hero-slide" aria-label="2 of 4" aria-roledescription="slide" hidden>
+              <a class="hero-feature" href="projects/agt-playbonds.html">
+                <div class="hero-feature-visual hero-feature-artwork"><img src="assets/agt/halloween-x.webp" alt="Halloween X" loading="lazy" decoding="async"><img src="assets/agt/monstros.webp" alt="Monstros" loading="lazy" decoding="async"><img src="assets/agt/saloon-shots.webp" alt="Saloon Shots" loading="lazy" decoding="async"></div>
+                <div class="hero-feature-copy"><span>PROFESSIONAL WORK · WEB GAMES</span><strong>AGT / Playbonds</strong><small>Phaser · JavaScript · HTML5</small></div>
+              </a>
+            </article>
+            <article class="hero-slide" aria-label="3 of 4" aria-roledescription="slide" hidden>
+              <a class="hero-feature" href="projects/astra-players.html">
+                <div class="hero-feature-visual hero-feature-phones"><img src="assets/astra/astra-slots-poster.jpg" alt="Astra Players slots" loading="lazy" decoding="async"><img src="assets/astra/astra-bingo-poster.jpg" alt="Astra Players bingo" loading="lazy" decoding="async"><img src="assets/astra/astra-match3-poster.jpg" alt="Astra Players Match 3" loading="lazy" decoding="async"></div>
+                <div class="hero-feature-copy"><span>PERSONAL PROJECT · MOBILE GAMES</span><strong>Astra Players</strong><small>Unity · C# · Android</small></div>
+              </a>
+            </article>
+            <article class="hero-slide" aria-label="4 of 4" aria-roledescription="slide" hidden>
+              <a class="hero-feature" href="projects/ar-construction.html">
+                <div class="hero-feature-visual"><img src="assets/ar-cover.jpg" alt="Architectural visualization in mixed reality on Meta Quest 3" loading="lazy" decoding="async"></div>
+                <div class="hero-feature-copy"><span>PERSONAL PROTOTYPE · MIXED REALITY</span><strong>Architectural AR</strong><small>Unity · Meta Quest 3 · Mixed Reality</small></div>
+              </a>
+            </article>
+          </div>
+          <div class="hero-controls" data-showcase-controls hidden>
+            <div class="hero-project-dots" role="group" aria-label="Choose featured project">
+              <button type="button" aria-label="Show VAULT GAMES" aria-current="true" data-project-index="0"><span></span></button>
+              <button type="button" aria-label="Show AGT / Playbonds" data-project-index="1"><span></span></button>
+              <button type="button" aria-label="Show Astra Players" data-project-index="2"><span></span></button>
+              <button type="button" aria-label="Show Architectural AR" data-project-index="3"><span></span></button>
+            </div>
+            <div class="hero-project-actions"><button type="button" data-project-previous aria-label="Previous featured project">Previous</button><button type="button" data-project-next aria-label="Next featured project">Next</button><button type="button" data-project-rotation>Pause</button></div>
+          </div>
+          <p class="visually-hidden" role="status" data-project-status></p>
+        </section>
       </section>
       <section id="experience" class="section section-tinted">
         <div class="container">
