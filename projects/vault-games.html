@@ -41,8 +41,21 @@
           <ul class="feature-list">
             <li>Reusable themes, GLSL effects, particles and synchronized animation and audio.</li>
             <li>Server-owned outcomes and a shared wallet, with idempotent requests and interrupted-round recovery.</li>
-            <li>Transactional persistence in Cloud Firestore, with the client, REST API and WebSocket gateway deployed on Netlify.</li>
             <li>Responsive layouts, persistent preferences and a validated iframe / postMessage integration demo.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="container section" aria-labelledby="backend-heading">
+        <div class="project-summary">
+          <div>
+            <p class="eyebrow">BACKEND &amp; DEPLOYMENT</p>
+            <h2 id="backend-heading">Local preparation.<br>Connected in the cloud.</h2>
+          </div>
+          <ul class="feature-list">
+            <li><strong>Local setup:</strong> Docker was used to prepare the local development environment before configuring the cloud services.</li>
+            <li><strong>API and realtime:</strong> the TypeScript / Node.js backend runs on Netlify Functions for REST requests and Netlify Server for authenticated WebSocket connections.</li>
+            <li><strong>Persistent state:</strong> a dedicated Firebase project uses Cloud Firestore transactions to store sessions, rounds, wallet updates and idempotent responses.</li>
+            <li><strong>Deployment:</strong> the Netlify CLI publishes the browser client and backend together. Server credentials stay in private environment configuration.</li>
           </ul>
         </div>
       </section>
