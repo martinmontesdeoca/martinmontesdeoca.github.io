@@ -54,6 +54,10 @@ figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
 .hero-feature-artwork, .hero-feature-phones { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 25px 20px; background: radial-gradient(ellipse at center, #233747, #09131e); }
 .hero-feature-artwork > img { width: 30%; height: auto; object-fit: contain; }
 .hero-feature-phones > img { width: 29%; height: 100%; object-fit: contain; border-radius: 5px; }
+.hero-feature-games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: center; gap: 14px; padding: 18px; background: radial-gradient(ellipse at center, #233747, #09131e); }
+.hero-game { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; text-align: center; }
+.hero-game img { width: 56px; height: 56px; border-radius: 12px; }
+.hero-game > span { display: grid; place-items: center; min-height: 35px; max-width: 175px; font-size: 14px; line-height: 1.25; font-weight: 650; }
 .hero-feature-copy { min-height: 126px; padding: 18px 22px; border-top: 1px solid var(--line); }
 .hero-feature-copy > span { display: block; color: #afc0bc; font-size: 12px; letter-spacing: .7px; }
 .hero-feature strong { display: block; font-size: 22px; margin-top: 4px; }
@@ -151,6 +155,8 @@ figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
 [hidden] { display: none !important; }
 @media (max-width: 1050px) {
   .hero { gap: 36px; }
+  .hero-feature-games { padding: 12px; gap: 8px; }
+  .hero-game img { width: 44px; height: 44px; }
   .project-copy { padding: 19px; }
   .project-copy h3 { font-size: 22px; }
   .commercial-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -195,6 +201,10 @@ figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
   .hero-feature-visual { aspect-ratio: 16/10; }
   .hero-feature-copy { min-height: 148px; padding: 18px; }
   .hero-feature-copy > span { font-size: 12px; letter-spacing: .3px; }
+  .hero-feature-games { padding: 8px; gap: 6px; }
+  .hero-game { gap: 3px; }
+  .hero-game img { width: 40px; height: 40px; border-radius: 9px; }
+  .hero-game > span { font-size: 12px; min-height: 30px; }
   .hero-project-actions button { padding-inline: 6px; font-size: 13px; }
   .project-card { display: flex; }
   .project-visual { aspect-ratio: 16/9; height: auto; border-right: 0; border-bottom: 1px solid var(--line); }
@@ -217,6 +227,7 @@ figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
   .visit-counter { margin-left: auto; }
 }
 @media (max-width: 360px) {
+  .hero-game img { width: 36px; height: 36px; }
   .header-inner { gap: 8px; }
   .site-header nav { gap: 7px; }
   .site-header nav a { font-size: 10.5px; }
