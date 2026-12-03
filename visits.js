@@ -3,7 +3,7 @@
   if (window.location.hostname !== 'martinmontesdeoca.github.io') return;
   const counter = document.getElementById('visitCount');
   if (!counter) return;
-  const counterBase = 'https://hits.sh/martinmontesdeoca.github.io/portfolio-2026-12-03-r2';
+  const counterBase = 'https://hits.sh/martinmontesdeoca.github.io/portfolio-2026-12-03-r3';
   const url = new URL(window.location.href);
   const owner = url.searchParams.get('owner');
   let excluded = owner === '1';
