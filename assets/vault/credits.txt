@@ -1,0 +1,26 @@
+VAULT GAMES — portfolio screenshots and scene recordings
+
+These images and silent videos show the VAULT GAMES demo. Game code, composition,
+UI and presentation adaptations: Martin Montes de Oca.
+
+Penalty Arena:
+- Low Poly Soccer Player by PropShop, CC BY 4.0.
+  https://sketchfab.com/3d-models/low-poly-soccer-player-45270d99f19d45fab208a70d1929469f
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: rig, uniforms, animation integration and rendered sprites.
+- Character animations: Mixamo, https://www.mixamo.com/
+- Orlando Stadium: Poly Haven (CC0), https://polyhaven.com/a/orlando_stadium
+- Grass004: ambientCG (CC0), https://ambientcg.com/view?id=Grass004
+
+Royal Raceway:
+- Horses and animations: Quaternius, Ultimate Animated Animal Pack (CC0).
+  https://quaternius.com/packs/ultimateanimatedanimals.html
+  Changes: jockey, saddle, coat/uniform variations and rendered sprites.
+- Original AI-generated environment; not part of the CC0 pack.
+
+Clips are silent recordings of the actual running local game's canvas, converted
+to H.264 MP4. Screenshots show the published browser UI. No AI-generated footage
+is used to simulate gameplay in these recordings.
+
+Additional art and audio credits are available in the live demo under Settings >
+Asset credits: https://pixijs-games-demo.netlify.app/
