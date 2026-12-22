@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="Extraction Point: a Unity shooter prototype for PC VR on Meta Quest 3, native Windows PC, desktop web and mobile web. Watch the VR playtest and play the browser demo.">
+    <meta name="description" content="Extraction Point: a Unity shooter prototype for PC VR on Meta Quest 3, native Windows PC and desktop web. Watch the VR playtest and play the desktop browser demo.">
     <meta name="theme-color" content="#0b1018">
     <meta property="og:title" content="Extraction Point | Martin Montes de Oca">
-    <meta property="og:description" content="Tactical enemies, a dynamic winter environment and Orbit AI support. PC VR, Windows PC, desktop web and mobile web.">
+    <meta property="og:description" content="Tactical enemies, a dynamic winter environment and Orbit AI support. PC VR, Windows PC and desktop web.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://martinmontesdeoca.github.io/projects/extraction-point.html">
     <meta property="og:image" content="https://martinmontesdeoca.github.io/assets/extraction-point/cover.jpg">
@@ -27,11 +27,12 @@
     </header>
     <main id="main" tabindex="-1">
       <section id="top" class="container project-intro"><a class="back-link" href="../index.html#work">← All projects</a>
-        <p class="eyebrow">PERSONAL PROTOTYPE · PC VR · WINDOWS PC · DESKTOP &amp; MOBILE WEB</p>
+        <p class="eyebrow">PERSONAL PROTOTYPE · PC VR · WINDOWS PC · DESKTOP WEB</p>
         <h1>Extraction Point<span class="accent">.</span></h1>
         <p class="project-description">A Unity shooter prototype exploring realistic urban environments, tactical enemy AI and Orbit, a companion drone that provides contextual support during combat.</p>
         <p class="stack">Unity 6 · C# · HDRP / URP · OpenXR · Local AI</p>
-        <div class="button-row"><a class="button button-primary" href="https://extraction-point-shooter.netlify.app/" target="_blank" rel="noopener">Play web demo <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="#video">Watch VR playtest <span aria-hidden="true">↓</span></a></div>
+        <div class="button-row"><a class="button button-primary" href="https://extraction-point-shooter.netlify.app/" target="_blank" rel="noopener">Play desktop demo <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="#video">Watch VR playtest <span aria-hidden="true">↓</span></a></div>
+        <p class="media-note">The public demo requires a desktop computer with a keyboard and mouse.</p>
       </section>
       <section id="video" class="container media-section" aria-labelledby="video-heading">
         <div class="section-heading"><div><p class="eyebrow">GAMEPLAY FOOTAGE</p><h2 id="video-heading">Inside the VR prototype<span class="accent">.</span></h2></div></div>
@@ -46,12 +47,11 @@
       </section>
       <section class="container section" aria-labelledby="platforms-heading">
         <div class="project-summary">
-          <div><p class="eyebrow">PLATFORMS &amp; CONTROLS</p><h2 id="platforms-heading">One project.<br>Four ways to play.</h2></div>
+          <div><p class="eyebrow">PLATFORMS &amp; CONTROLS</p><h2 id="platforms-heading">One project.<br>Three ways to play.</h2></div>
           <ul class="feature-list">
             <li><strong>PC VR — Meta Quest 3:</strong> runs on a Windows PC connected to the headset through Quest Link or Air Link, with tracked head movement and VR controllers. This is the version shown in the video; it is not a standalone Quest app.</li>
             <li><strong>Windows PC — native desktop:</strong> a separate executable with keyboard and mouse controls, sharing the environment, combat systems and Orbit assistance.</li>
             <li><strong>Desktop web — WebGL:</strong> play directly in a compatible browser with keyboard and mouse. No game installation required.</li>
-            <li><strong>Mobile web — touch controls:</strong> the same demo link detects mobile devices and provides a movement stick, touch aiming, firing and weapon selection. Graphics adapt automatically, targeting 30 FPS; performance depends on the device. Landscape orientation is recommended.</li>
           </ul>
         </div>
       </section>
@@ -72,7 +72,7 @@
           <ul class="feature-list">
             <li><strong>Live game context:</strong> assistance uses ammunition, health, radar contacts, cover and route information. Rule-based alerts remain available alongside the LLM.</li>
             <li><strong>PC and PC VR:</strong> local language and speech models run through Ollama, Whisper and Piper after setup, supporting spoken questions and responses.</li>
-            <li><strong>Web and mobile web:</strong> start immediately with standard radio, radar and markers, or choose the optional browser LLM. The model downloads on first use (about 300 MB) and requires WebGPU and enough device memory.</li>
+            <li><strong>Desktop web:</strong> start immediately with standard radio, radar and markers, or choose the optional browser LLM. The model downloads on first use (about 300 MB) and requires WebGPU and enough device memory.</li>
             <li><strong>Browser voice:</strong> questions and live voice are available on supported browsers. Speech services may process audio online; the optional LLM runs in the browser. Availability depends on the browser and microphone permission.</li>
           </ul>
         </div>
