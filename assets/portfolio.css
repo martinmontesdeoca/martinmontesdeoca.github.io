@@ -77,6 +77,7 @@ figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
 .button-secondary { background: #ffffff03; }
 .button:hover { border-color: var(--accent); }
 .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.project-grid-four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .project-card { min-width: 0; border: 1px solid var(--line); border-radius: 13px; overflow: hidden; background: var(--panel); display: flex; flex-direction: column; }
 .project-visual { display: block; aspect-ratio: 16/10; overflow: hidden; background: #07121c; border-bottom: 1px solid var(--line); }
 .project-visual > img { width: 100%; height: 100%; object-fit: cover; }
@@ -152,6 +153,12 @@ figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
 .media-note { color: #92a4b5; font-size: 12px; margin-top: 22px; }
 .media-note a { color: #b7cbd4; text-decoration: underline; text-underline-offset: 3px; }
 .ar-video video { display: block; width: 100%; aspect-ratio: 16/9; max-height: 70vh; background: #030608; border-radius: 12px; }
+.video-player { position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #030608; }
+.video-player video { display: block; width: 100%; height: auto; }
+.video-loading { position: absolute; inset: 0 0 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px; background: #061019b8; color: var(--text); font-size: 14px; text-align: center; pointer-events: none; }
+.video-spinner { width: 38px; height: 38px; border: 2px solid #b9f47b33; border-top-color: var(--accent); border-radius: 50%; animation: video-loading-spin .8s linear infinite; }
+.video-loading-error .video-spinner { display: none; }
+@keyframes video-loading-spin { to { transform: rotate(360deg); } }
 .agt-gallery { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 28px 18px; }
 .agt-gallery img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 10px; background: var(--panel); }
 .agt-gallery figcaption { font-size: 12px; }
@@ -236,6 +243,7 @@ figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
   .site-header nav a { font-size: 10.5px; }
 }
 @media (prefers-reduced-motion: reduce) {
+  .video-spinner { animation: none; }
   html { scroll-behavior: auto; }
   .hero-slide { animation: none; }
   .hero-project-dots button > span { transition: none; }

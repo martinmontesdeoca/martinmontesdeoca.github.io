@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Extraction Point: a Unity shooter prototype for PC VR on Meta Quest 3, native Windows PC, desktop web and mobile web. Watch the VR playtest and play the browser demo.">
+    <meta name="theme-color" content="#0b1018">
+    <meta property="og:title" content="Extraction Point | Martin Montes de Oca">
+    <meta property="og:description" content="Tactical enemies, a dynamic winter environment and Orbit AI support. PC VR, Windows PC, desktop web and mobile web.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://martinmontesdeoca.github.io/projects/extraction-point.html">
+    <meta property="og:image" content="https://martinmontesdeoca.github.io/assets/extraction-point/cover.jpg">
+    <meta property="og:image:alt" content="Orbit drone deployment in Extraction Point's neon-lit urban alley">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://martinmontesdeoca.github.io/projects/extraction-point.html">
+    <title>Extraction Point | Martin Montes de Oca</title>
+    <link rel="stylesheet" href="../assets/portfolio.css?v=acbfcbae0f70">
+    <script src="../assets/portfolio.js?v=96dc9fb3f3b0" defer></script>
+    <script src="../assets/video-loading.js?v=6128568607ec" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner"><a class="brand" href="../index.html#top" aria-label="Martin Montes de Oca, home">MM<span>.</span></a>
+        <nav aria-label="Main navigation"><a href="../index.html#experience">Experience</a><a href="../index.html#work">Projects</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section id="top" class="container project-intro"><a class="back-link" href="../index.html#work">← All projects</a>
+        <p class="eyebrow">PERSONAL PROTOTYPE · PC VR · WINDOWS PC · DESKTOP &amp; MOBILE WEB</p>
+        <h1>Extraction Point<span class="accent">.</span></h1>
+        <p class="project-description">A Unity shooter prototype exploring realistic urban environments, tactical enemy AI and Orbit, a companion drone that provides contextual support during combat.</p>
+        <p class="stack">Unity 6 · C# · HDRP / URP · OpenXR · Local AI</p>
+        <div class="button-row"><a class="button button-primary" href="https://extraction-point-shooter.netlify.app/" target="_blank" rel="noopener">Play web demo <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="#video">Watch VR playtest <span aria-hidden="true">↓</span></a></div>
+      </section>
+      <section id="video" class="container media-section" aria-labelledby="video-heading">
+        <div class="section-heading"><div><p class="eyebrow">GAMEPLAY FOOTAGE</p><h2 id="video-heading">Inside the VR prototype<span class="accent">.</span></h2></div></div>
+        <div class="video-player" data-video-player>
+          <video controls playsinline preload="none" width="1442" height="842" poster="../assets/extraction-point/cover.jpg" aria-label="Extraction Point — Meta Quest 3 PC VR gameplay with game audio">
+            <source src="../assets/extraction-point/Darsena-VR-LinkedIn-Demo.mp4" type="video/mp4">
+            Your browser cannot play this video. Use the download link below.
+          </video>
+          <div class="video-loading" data-video-loading role="status" aria-live="polite" hidden><span class="video-spinner" aria-hidden="true"></span><span data-video-message>Loading video…</span></div>
+        </div>
+        <p class="media-note">35-second PC VR playtest with game audio. Meta Quest 3 connected to a Windows PC; this is the original recording. <a href="../assets/extraction-point/Darsena-VR-LinkedIn-Demo.mp4" download>Download video (46 MB)</a>.</p>
+      </section>
+      <section class="container section" aria-labelledby="platforms-heading">
+        <div class="project-summary">
+          <div><p class="eyebrow">PLATFORMS &amp; CONTROLS</p><h2 id="platforms-heading">One project.<br>Four ways to play.</h2></div>
+          <ul class="feature-list">
+            <li><strong>PC VR — Meta Quest 3:</strong> runs on a Windows PC connected to the headset through Quest Link or Air Link, with tracked head movement and VR controllers. This is the version shown in the video; it is not a standalone Quest app.</li>
+            <li><strong>Windows PC — native desktop:</strong> a separate executable with keyboard and mouse controls, sharing the environment, combat systems and Orbit assistance.</li>
+            <li><strong>Desktop web — WebGL:</strong> play directly in a compatible browser with keyboard and mouse. No game installation required.</li>
+            <li><strong>Mobile web — touch controls:</strong> the same demo link detects mobile devices and provides a movement stick, touch aiming, firing and weapon selection. Graphics adapt automatically, targeting 30 FPS; performance depends on the device. Landscape orientation is recommended.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="container section" aria-labelledby="gameplay-heading">
+        <div class="project-summary">
+          <div><p class="eyebrow">ENVIRONMENT &amp; GAMEPLAY</p><h2 id="gameplay-heading">A changing combat zone.</h2></div>
+          <ul class="feature-list">
+            <li><strong>Dynamic winter environment:</strong> detailed urban alleys with atmospheric lighting, snow accumulation, footprints and impact marks.</li>
+            <li><strong>Tactical NPCs:</strong> enemies seek cover, peek to fire, reposition and coordinate covering fire and flanking attacks. Melee attackers close the distance while dodging.</li>
+            <li><strong>Combat feedback:</strong> weapon-specific recoil, muzzle smoke, shell ejection, spatial audio and hit reactions.</li>
+            <li><strong>Orbit overwatch:</strong> a companion drone with a 24-meter radar, voice alerts and holographic markers for threats, cover and the route ahead.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="container section" aria-labelledby="orbit-heading">
+        <div class="project-summary">
+          <div><p class="eyebrow">CONTEXTUAL AI SUPPORT</p><h2 id="orbit-heading">Orbit reads the situation.</h2></div>
+          <ul class="feature-list">
+            <li><strong>Live game context:</strong> assistance uses ammunition, health, radar contacts, cover and route information. Rule-based alerts remain available alongside the LLM.</li>
+            <li><strong>PC and PC VR:</strong> local language and speech models run through Ollama, Whisper and Piper after setup, supporting spoken questions and responses.</li>
+            <li><strong>Web and mobile web:</strong> start immediately with standard radio, radar and markers, or choose the optional browser LLM. The model downloads on first use (about 300 MB) and requires WebGPU and enough device memory.</li>
+            <li><strong>Browser voice:</strong> questions and live voice are available on supported browsers. Speech services may process audio online; the optional LLM runs in the browser. Availability depends on the browser and microphone permission.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="container section" aria-labelledby="technology-heading">
+        <div class="project-summary">
+          <div><p class="eyebrow">TECHNOLOGY &amp; DEVELOPMENT</p><h2 id="technology-heading">Built across platforms.</h2></div>
+          <ul class="feature-list">
+            <li><strong>Game development:</strong> Unity 6 and C#, HDRP for PC VR, URP for the browser profile, and OpenXR for headset and controller integration.</li>
+            <li><strong>Assets and rendering:</strong> Blender, baked assets and custom shaders, with separate quality profiles to balance detail and runtime cost.</li>
+            <li><strong>AI integration:</strong> Qwen 2.5 1.5B, Ollama, Whisper and Piper on PC; Qwen 2.5 0.5B with WebLLM and WebGPU for the optional browser assistant.</li>
+            <li><strong>Snow map generation:</strong> Python, PyTorch and CUDA on an NVIDIA RTX 5080.</li>
+            <li><strong>AI-assisted development:</strong> OpenAI Codex. This personal prototype is in active development.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer class="container site-footer"><a class="footer-name" href="../index.html#top">Martin Montes de Oca <span>· Uruguay</span></a><span>© 2026</span></footer>
+  </body>
+</html>
